@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopier</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f8f8f8;
+      color: #333;
+      padding: 20px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: #d94d2d;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .market {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .market span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 500;
+    }
+
+    .market span i {
+      color: #d94d2d;
+      font-size: 18px;
+    }
+
+    .cart-icon {
+      position: relative;
+      background-color: #d94d2d;
+      color: white;
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 18px;
+    }
+
+    .cart-icon i {
+      color: white;
+    }
+
+    .categories {
+      margin: 25px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .categories button {
+      padding: 8px 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background-color: white;
+      color: #333;
+      cursor: default;
+    }
+
+    .categories button.active {
+      background-color: #d94d2d;
+      color: white;
+      border: none;
+    }
+
+    .categories input {
+      flex: 1;
+      min-width: 200px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      margin: 15px 0 8px;
+      color: #333;
+      font-size: 18px;
+    }
+
+    .card p {
+      color: #777;
+      font-size: 14px;
+      margin-bottom: 12px;
+      height: 50px;
+      overflow: hidden;
+    }
+
+    .price {
+      color: #d94d2d;
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .add-btn {
+      background-color: #d94d2d;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 16px;
+      cursor: default;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .add-btn i {
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header>
+    <h1>SHOPIER</h1>
+    <div class="market">
+      <span><i class="fa-solid fa-store"></i> Market</span>
+      <div class="cart-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+    </div>
+  </header>
+
+  <section class="categories">
+    <button class="active">All</button>
+    <button>men's clothing</button>
+    <button>jewelery</button>
+    <button>electronics</button>
+    <button>women's clothing</button>
+    <input type="text" placeholder="Search products...">
+  </section>
+
+  <main class="products">
+    <div class="card">
+      <img src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png" alt="Backpack">
+      <h3>Fjallraven - Foldsack No. 1</h3>
+      <p>Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve...</p>
+      <div class="price">$109.95</div>
+      <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png" alt="Shirt">
+      <h3>Mens Casual Premium Slim Fit</h3>
+      <p>Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathability...</p>
+      <div class="price">$22.30</div>
+      <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png" alt="Jacket">
+      <h3>Mens Cotton Jacket</h3>
+      <p>Great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, traveling, or casual wear...</p>
+      <div class="price">$55.99</div>
+      <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add to cart</button>
+    </div>
+  </main>
+
+</body>
+</html>
